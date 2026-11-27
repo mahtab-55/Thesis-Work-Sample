@@ -29,13 +29,8 @@ The following figure compares the model predictions with the actual simulation r
 
 The Odd-Floor Model was developed to predict daylight performance on the odd-numbered floors.
 
-### 2.1 Training and Validation Loss
 
-The following figure illustrates the training and validation loss throughout the fine-tuning process.
-
-![Odd-Floor Training and Validation Loss](Daylight_ANN/Odd_Floor_Model/Training_Validation_Loss.png)
-
-### 2.2 Predicted vs. Actual
+### 2.1 Predicted vs. Actual
 
 The following figure compares the model predictions with the actual simulation results for the daylight output metrics.
 
