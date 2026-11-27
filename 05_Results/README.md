@@ -23,16 +23,18 @@ The following figure compares the model predictions with the actual simulation r
 
 ### 1.3 Performance Metrics
 
-Model	Metrics	R2
-ANN	MAE
-ANN	RMSE
-ANN
-Daylight	Overall	0.994	1.110	2.347
-	DA	0.995	-	-
-	GA	0.996	-	-
-	UDI	0.987	-	-
-	ASE	0.999	-	-
-View quality	VQI	0.914	0.034	0.070
+
+### Performance Metrics – Even-Floor ANN Model
+
+| Model | Metrics | R² | MAE | RMSE |
+|---|---|---:|---:|---:|
+| Daylight ANN | Overall | 0.994 | 1.110 | 2.347 |
+| Daylight ANN | DA | 0.995 | – | – |
+| Daylight ANN | GA | 0.996 | – | – |
+| Daylight ANN | UDI | 0.987 | – | – |
+| Daylight ANN | ASE | 0.999 | – | – |
+| View Quality ANN | VQI | 0.914 | 0.034 | 0.070 |
+
 
 ## 2. Odd-Floor ANN Model
 
