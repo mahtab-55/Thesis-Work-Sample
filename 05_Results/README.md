@@ -13,8 +13,8 @@ The Even-Floor Model was trained using data from the even-numbered floors.
 
 The following figure illustrates the training and validation loss throughout the model training process.
 
-![Even-Floor Training and Validation Loss](Daylight_ANN/Even_Floor_Model/Training_Validation_Loss.png)
-
+(Daylight_ANN/Even_Floor_Model/Training_Validation_Loss.png)
+](https://github.com/mahtab-55/Thesis-Work-Sample/blob/main/05_Results/Even_Floor_Model/Predicted_vs_Actual.png)
 ### 1.2 Predicted vs. Actual
 
 The following figure compares the model predictions with the actual simulation results for the daylight output metrics.
