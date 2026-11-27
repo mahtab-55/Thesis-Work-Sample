@@ -23,7 +23,16 @@ The following figure compares the model predictions with the actual simulation r
 
 ### 1.3 Performance Metrics
 
-[Performance metrics table to be added here.]
+Model	Metrics	R2
+ANN	MAE
+ANN	RMSE
+ANN
+Daylight	Overall	0.994	1.110	2.347
+	DA	0.995	-	-
+	GA	0.996	-	-
+	UDI	0.987	-	-
+	ASE	0.999	-	-
+View quality	VQI	0.914	0.034	0.070
 
 ## 2. Odd-Floor ANN Model
 
@@ -38,4 +47,13 @@ The following figure compares the model predictions with the actual simulation r
 
 ### 2.3 Performance Metrics
 
-[Performance metrics table to be added here.]
+Model	Metrics	R2
+ANN	MAE
+ANN	RMSE
+ANN
+Daylight	Overall	0.948	2.225	4.543
+	DA	0.967	-	-
+	GA	0.966	-	-
+	UDI	0.857	-	-
+	ASE	0.998	-	-
+View quality	VQI	0.845	0.061	0.089
