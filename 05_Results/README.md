@@ -13,13 +13,13 @@ The Even-Floor Model was trained using data from the even-numbered floors.
 
 The following figure illustrates the training and validation loss throughout the model training process.
 
-(Daylight_ANN/Even_Floor_Model/Training_Validation_Loss.png)
-](https://github.com/mahtab-55/Thesis-Work-Sample/blob/main/05_Results/Even_Floor_Model/Predicted_vs_Actual.png)
+![Even-Floor Predicted vs Actual](Even_Floor_Model/Training_Validation_Loss.png)
+
 ### 1.2 Predicted vs. Actual
 
 The following figure compares the model predictions with the actual simulation results for the daylight output metrics.
 
-![Even-Floor Predicted vs Actual](Daylight_ANN/Even_Floor_Model/Predicted_vs_Actual.png)
+![Even-Floor Predicted vs Actual](Even_Floor_Model/Predicted_vs_Actual.png)
 
 ### 1.3 Performance Metrics
 
@@ -43,7 +43,7 @@ The Odd-Floor Model was developed to predict daylight performance on the odd-num
 
 The following figure compares the model predictions with the actual simulation results for the daylight output metrics.
 
-![Odd-Floor Predicted vs Actual](Daylight_ANN/Odd_Floor_Model/Predicted_vs_Actual.png)
+![Odd-Floor Predicted vs Actual](Odd_Floor_Model/Predicted_vs_Actual.png)
 
 ### 2.3 Performance Metrics
 
