@@ -33,7 +33,7 @@ The following figure compares the model predictions with the actual simulation r
 | Daylight ANN | GA | 0.996 | – | – |
 | Daylight ANN | UDI | 0.987 | – | – |
 | Daylight ANN | ASE | 0.999 | – | – |
-| View Quality ANN | VQI | 0.914 | 0.034 | 0.070 |
+
 
 
 ## 2. Odd-Floor ANN Model
@@ -59,5 +59,5 @@ The following figure compares the model predictions with the actual simulation r
 | Daylight ANN | GA | 0.966 | – | – |
 | Daylight ANN | UDI | 0.857 | – | – |
 | Daylight ANN | ASE | 0.998 | – | – |
-| View Quality ANN | VQI | 0.845 | 0.061 | 0.089 |
+
 
