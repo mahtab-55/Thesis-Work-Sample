@@ -1,20 +1,46 @@
 
 # Model Performance and Evaluation
 
-This folder presents the performance evaluation of the developed ANN models through selected visualizations.
+This folder presents the performance evaluation of the developed Artificial Neural Network (ANN) models for daylight prediction.
 
-## 1. Daylight ANN Model
+The evaluation includes two models: the Even-Floor Model and the Odd-Floor Model. Their predictive performance is assessed using R², MAE, and MSE, alongside visual comparisons of predicted and actual values and training and validation loss curves.
 
-The following figures illustrate the predictive performance and training behaviour of the Daylight ANN model for the four output metrics: DA, GA, UDI, and ASE.
+## 1. Even-Floor ANN Model
 
-### 1.1 Actual vs. Predicted
+The Even-Floor Model was trained using data from the even-numbered floors.
 
-This figure compares the actual simulation results with the values predicted by the ANN model for each output variable. The alignment of the predictions with the 1:1 reference line provides a visual indication of the model's predictive accuracy.
+### 1.1 Training and Validation Loss
 
-### 1.2 Training and Validation Loss
+The following figure illustrates the training and validation loss throughout the model training process.
 
-This figure illustrates the training and validation loss throughout the model training process, providing insight into the learning behaviour and convergence of the ANN model.
+![Even-Floor Training and Validation Loss](Daylight_ANN/Even_Floor_Model/Training_Validation_Loss.png)
 
-### 1.3 R² for Each Output
+### 1.2 Predicted vs. Actual
 
-This figure presents the coefficient of determination (R²) for each predicted output variable, providing a comparative overview of the model's predictive performance across the four daylight metrics.
+The following figure compares the model predictions with the actual simulation results for the daylight output metrics.
+
+![Even-Floor Predicted vs Actual](Daylight_ANN/Even_Floor_Model/Predicted_vs_Actual.png)
+
+### 1.3 Performance Metrics
+
+[Performance metrics table to be added here.]
+
+## 2. Odd-Floor ANN Model
+
+The Odd-Floor Model was developed to predict daylight performance on the odd-numbered floors.
+
+### 2.1 Training and Validation Loss
+
+The following figure illustrates the training and validation loss throughout the fine-tuning process.
+
+![Odd-Floor Training and Validation Loss](Daylight_ANN/Odd_Floor_Model/Training_Validation_Loss.png)
+
+### 2.2 Predicted vs. Actual
+
+The following figure compares the model predictions with the actual simulation results for the daylight output metrics.
+
+![Odd-Floor Predicted vs Actual](Daylight_ANN/Odd_Floor_Model/Predicted_vs_Actual.png)
+
+### 2.3 Performance Metrics
+
+[Performance metrics table to be added here.]
